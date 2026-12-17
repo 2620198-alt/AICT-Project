@@ -1,66 +1,84 @@
-\# Student Portfolio Website
+\# Fashion Design – Online Clothing Shop
 
 
 
-\## Project Description
+\## 1. Project Description
 
-The Student Portfolio Website is a personal website designed to showcase a student's academic background, technical skills, achievements, and projects. It provides a simple and professional online profile.
-
-
-
-\## Planned Website Features
-
-\- Home Page
-
-\- About Me
-
-\- Education Details
-
-\- Technical Skills
-
-\- Projects Showcase
-
-\- Contact Information
+Fashion Design is a front-end online clothing shop developed using HTML, CSS and JavaScript. It allows visitors to explore clothing and accessories through a simple and attractive website.
 
 
 
-\## Technologies
+\## 2. Website Pages
 
-\- HTML
+\- index.html – Home
 
-\- CSS
+\- shop.html – Shop
+
+\- about.html – About
+
+\- contact.html – Contact
+
+
+
+\## 3. Main Features
+
+\- Product browsing
+
+\- Product search
+
+\- Category-based filtering
+
+\- Shopping cart counter with pop-up
+
+\- Contact form validation
+
+\- Light and dark theme
+
+
+
+\## 4. Technologies Used
+
+\- HTML5
+
+\- CSS3
 
 \- JavaScript
 
 
 
-\## Project Objectives
+\## 5. Project Objectives
 
-\- To create a professional online student profile.
+\- To develop an online clothing shop interface.
 
-\- To display academic qualifications and technical skills.
+\- To provide easy product browsing.
 
-\- To showcase completed projects.
+\- To implement search and category filtering.
 
-\- To provide contact information in one place.
+\- To demonstrate JavaScript functionality.
 
-\## Development Plan
-
-
-
-The development of this portfolio website will be completed in the following stages:
+\- To create a user-friendly website.
 
 
+
+\## 6. Development Plan
 
 1\. Design the website layout.
 
-2\. Create the homepage using HTML.
+2\. Develop the home page.
 
-3\. Apply styling using CSS.
+3\. Create the remaining website pages.
 
-4\. Add interactive features using JavaScript.
+4\. Apply CSS styling.
 
-5\. Test the website and correct errors.
+5\. Add JavaScript functionality.
 
-6\. Finalize the project documentation.
+6\. Test the website.
+
+7\. Finalize documentation.
+
+
+
+\## 7. Current Project Scope
+
+This is a front-end demonstration. It does not currently include a backend, database or payment processing.
 
